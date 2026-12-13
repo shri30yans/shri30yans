@@ -1,25 +1,30 @@
-<img src="assets/hero.gif" alt="Shriyans Gandhi" width="100%" />
+## Shriyans Gandhi
 
-<p>
-  <a href="https://shri30yans.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F1115?style=flat-square&logo=react&logoColor=8C9BFF" alt="Portfolio" /></a>
-  <a href="mailto:shriyans.gandhi@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+Backend engineer at **CRED**. Distributed systems by day, AI agents and engines the rest of the time.
 
-I'm a problem solver. I like experimenting, learning as I go, and figuring out what will actually help, whether that's an AI agent, a faster pipeline or a tool that doesn't exist yet. Bring me the messy problem and let's solve it together.
+Bring me the messy problem.
 
-## Selected work
+- First author of *Synth: Code as the Control Plane for Long-Horizon Agents* (IntelliSys 2026, Springer).
+- Made Consoles India, a console stock-alert service that grew to 8,000+ users and was featured by IGN India.
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/shri30yans/voice-agent"><img src="assets/card-voice-agent.svg" alt="voice-agent" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/shri30yans/deslopify"><img src="assets/card-deslopify.svg" alt="deslopify" width="100%" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/shri30yans/autocode"><img src="assets/card-autocode.svg" alt="autocode" width="100%" /></a></td>
-    <td width="50%"><a href="https://github.com/shri30yans/turbomotion"><img src="assets/card-turbomotion.svg" alt="turbomotion" width="100%" /></a></td>
-  </tr>
-</table>
+### Agents
 
-## Get in touch
+- [**deslopify**](https://github.com/shri30yans/deslopify) — Quality layer for AI coding agents: codemap, write-time guards, slop detectors and a bounded review loop
+- [**autocode**](https://github.com/shri30yans/autocode) — Local control plane that orchestrates Claude, Cursor, Codex and OpenCode agents
+- [**voice-agent**](https://github.com/shri30yans/voice-agent) — Real-time voice agent with on-device ASR, streaming LLM replies, TTS and barge-in
+- [**redlib-mcp**](https://github.com/shri30yans/redlib-mcp) — Stateless Rust MCP server for searching and reading Reddit
 
-Have a hard problem or an agent idea? [Email me](mailto:shriyans.gandhi@gmail.com) or see my [portfolio](https://shri30yans.github.io/).
+### Engines and systems
+
+- [**turbomotion**](https://github.com/shri30yans/turbomotion) — Native Rust motion-graphics engine: JSON compositions to H.264, Skia on Metal
+- [**Rust-Game-Engine**](https://github.com/shri30yans/Rust-Game-Engine) — Deterministic simulation, wgpu renderer, physics and netcode for multiplayer shooters
+- [**godot-npe**](https://github.com/shri30yans/godot-npe) — Godot 4 fork with opt-in Mobile renderer extensions
+- [**EmoStream**](https://github.com/shri30yans/EmoStream) — Kafka → Spark → WebSocket fan-out for real-time event streams
+
+### Stack
+
+`Java` `Go` `Python` `Rust` `TypeScript` · `Kafka` `Temporal` `Redis` `PostgreSQL` `AWS` · `Claude Agent SDK` `MCP`
+
+---
+
+[shri30yans.github.io](https://shri30yans.github.io/) · [shriyans.gandhi@gmail.com](mailto:shriyans.gandhi@gmail.com)
